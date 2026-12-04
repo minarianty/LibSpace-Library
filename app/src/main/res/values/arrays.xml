@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="kategori_buku_array">
+        <item>Fiksi &amp; Sastra</item>
+        <item>Sejarah &amp; Sastra</item>
+        <item>Pengembangan Diri</item>
+        <item>Sains &amp; Teknologi</item>
+    </string-array>
+
+    <string-array name="role_petugas_array">
+        <item>Petugas Sirkulasi</item>
+        <item>Petugas Referensi</item>
+    </string-array>
+</resources>

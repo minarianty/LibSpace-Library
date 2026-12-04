@@ -2,4 +2,33 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- LibSpace Admin - DESIGN.md palette -->
+    <color name="surface">#FFF9F9FF</color>
+    <color name="surface_container_lowest">#FFFFFFFF</color>
+    <color name="surface_container_low">#FFF0F3FF</color>
+    <color name="surface_container">#FFE7EEFF</color>
+    <color name="surface_container_high">#FFDEE8FF</color>
+    <color name="primary">#FF243E76</color>
+    <color name="primary_container">#FF3D568F</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="primary_fixed">#FFD9E2FF</color>
+    <color name="on_primary_fixed">#FF001945</color>
+    <color name="secondary">#FF435E8F</color>
+    <color name="secondary_fixed">#FFD7E2FF</color>
+    <color name="on_secondary_fixed">#FF001B3F</color>
+    <color name="secondary_container">#FFACC7FF</color>
+    <color name="on_secondary_container">#FF375283</color>
+    <color name="tertiary">#FF3D4415</color>
+    <color name="tertiary_fixed">#FFDFE8A8</color>
+    <color name="on_tertiary_fixed">#FF191E00</color>
+    <color name="error">#FFBA1A1A</color>
+    <color name="error_container">#FFFFDAD6</color>
+    <color name="on_error_container">#FF93000A</color>
+    <color name="on_surface">#FF111C2D</color>
+    <color name="on_surface_variant">#FF444650</color>
+    <color name="muted">#FF64748B</color>
+    <color name="outline">#FF747781</color>
+    <color name="outline_variant">#FFC4C6D1</color>
+    <color name="border">#FFE2E8F0</color>
 </resources>
