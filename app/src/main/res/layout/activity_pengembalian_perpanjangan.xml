@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F9F9FF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <Button
+            android:id="@+id/btnKembaliDashboard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="‹  Kembali"
+            android:textColor="#243E76"
+            android:backgroundTint="#E8ECF8" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Pengembalian dan Perpanjangan"
+            android:textColor="#243E76"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Kelola pengembalian buku dan permohonan perpanjangan masa pinjam."
+            android:textColor="#777777"
+            android:textSize="14sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnTabPengembalian"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Pengembalian"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#243E76" />
+
+            <Button
+                android:id="@+id/btnTabPerpanjangan"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="Perpanjangan"
+                android:textColor="#243E76"
+                android:backgroundTint="#E8ECF8" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutPengembalian"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="Pencarian Transaksi"
+                android:textColor="#243E76"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etCariTransaksiKembali"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:hint="Masukkan ID transaksi atau ID anggota"
+                android:padding="14dp"
+                android:backgroundTint="#243E76" />
+
+            <Button
+                android:id="@+id/btnCariTransaksiKembali"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Cari Transaksi"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#3D568F" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="Detail Peminjaman"
+                android:textColor="#243E76"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvInfoTransaksiKembali"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:padding="16dp"
+                android:background="#E8ECF8"
+                android:text="Belum ada transaksi yang dipilih."
+                android:textColor="#243E76"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Kondisi Buku"
+                android:textColor="#243E76"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/spinnerKondisiBuku"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="#243E76" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Denda kondisi buku akan mengikuti ketentuan perpustakaan."
+                android:textColor="#777777"
+                android:textSize="12sp" />
+
+            <EditText
+                android:id="@+id/etCatatanPengembalian"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:gravity="top"
+                android:hint="Catatan kondisi buku (opsional)"
+                android:minLines="3"
+                android:padding="14dp"
+                android:backgroundTint="#243E76" />
+
+            <TextView
+                android:id="@+id/tvRincianDendaKembali"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:padding="16dp"
+                android:background="#FFF1E6"
+                android:text="Rincian Denda&#10;Keterlambatan: Rp0&#10;Kondisi buku: Rp0&#10;Total: Rp0"
+                android:textColor="#8A4B19"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/btnProsesPengembalian"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Proses Pengembalian"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#243E76" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutPerpanjangan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="Daftar Permohonan Perpanjangan"
+                android:textColor="#243E76"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Periksa permohonan anggota sebelum menyetujui atau menolak perpanjangan."
+                android:textColor="#777777"
+                android:textSize="13sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="#FFFFFF">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Budi Prasetyo"
+                    android:textColor="#243E76"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="ID Transaksi: TRX-2024-001&#10;Buku: Pemrograman Android&#10;Jatuh tempo: 10 Oktober 2024&#10;Permohonan: Tambahan 7 hari"
+                    android:textColor="#666666"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tvStatusPerpanjanganBudi"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="Status: Menunggu persetujuan"
+                    android:textColor="#B7791F"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/btnSetujuiPerpanjangan"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Setujui Perpanjangan"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#2E7D32" />
+
+                <Button
+                    android:id="@+id/btnTolakPerpanjangan"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Tolak Permohonan"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#B94A48" />
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:padding="14dp"
+                android:background="#E8ECF8"
+                android:text="Ketentuan: Perpanjangan maksimal 7 hari dan hanya dapat dilakukan satu kali. Permohonan tidak dapat disetujui jika terdapat antrean pemesanan buku atau ketentuan lain yang tidak terpenuhi."
+                android:textColor="#243E76"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="24dp"
+            android:gravity="center"
+            android:text="LibSpace Petugas"
+            android:textColor="#999999"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+</ScrollView>

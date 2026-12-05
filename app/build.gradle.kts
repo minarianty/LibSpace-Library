@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.libspacelibrary"
+    namespace = "com.example.libspacepetugas"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.libspacelibrary"
+        applicationId = "com.example.libspacepetugas"
         minSdk = 24
         targetSdk = 37
         versionCode = 1

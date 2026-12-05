@@ -22,5 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "LibSpace Library"
+rootProject.name = "LibSpacePetugas"
 include(":app")
+ 
