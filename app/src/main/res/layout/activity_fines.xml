@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#FDFDF5">
+    <include layout="@layout/include_user_header" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+            <Button android:id="@+id/btnFinesBack" android:layout_width="wrap_content" android:layout_height="38dp" android:text="‹  Kembali" android:textAllCaps="false" android:textColor="#3D568F" android:backgroundTint="#DEE8FF" android:textSize="10sp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Denda &amp; Pembayaran" android:textColor="#1E293B" android:textSize="20sp" android:fontFamily="@font/poppins_bold"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="vertical" android:padding="16dp" android:background="#FFDDDA">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="TOTAL DENDA BELUM DIBAYAR" android:textColor="#9A3030" android:textSize="10sp" android:fontFamily="@font/poppins_bold"/>
+                <TextView android:id="@+id/tvFineAmount" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Rp 0" android:textColor="#9A3030" android:textSize="27sp" android:fontFamily="@font/poppins_bold"/>
+                <TextView android:id="@+id/tvFineStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Tidak ada denda aktif" android:textColor="#9A3030" android:textSize="10sp"/>
+            </LinearLayout>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="Penangguhan Akses Peminjaman Baru" android:textColor="#1E293B" android:textSize="14sp" android:fontFamily="@font/poppins_bold"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:padding="13dp" android:background="#FFFFFF" android:text="Denda yang belum dibayar membatasi pengajuan peminjaman baru, baik buku fisik maupun E-book. Hak akses membaca E-book yang sedang aktif tetap dapat digunakan sampai masa pinjam berakhir." android:textColor="#64748B" android:textSize="11sp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="Riwayat &amp; Berkas Denda" android:textColor="#1E293B" android:textSize="14sp" android:fontFamily="@font/poppins_bold"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:padding="13dp" android:background="#FFFFFF" android:text="Nominal denda dan alasan penagihan ditetapkan oleh Petugas sesuai ketentuan perpustakaan.&#10;Riwayat pembayaran akan tercatat setelah status transaksi diperbarui." android:textColor="#64748B" android:textSize="11sp" android:lineSpacingExtra="4dp"/>
+            <Button android:id="@+id/btnPayFine" android:layout_width="match_parent" android:layout_height="50dp" android:layout_marginTop="18dp" android:backgroundTint="#3D568F" android:text="Bayar Denda (Simulasi)" android:textAllCaps="false" android:textColor="#FFFFFF" android:textSize="12sp" android:fontFamily="@font/poppins_bold"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="center" android:text="Pembayaran pada versi ini masih berupa simulasi lokal." android:textColor="#64748B" android:textSize="9sp"/>
+        </LinearLayout>
+    </ScrollView>
+    <include layout="@layout/include_user_bottom_nav" />
+</LinearLayout>

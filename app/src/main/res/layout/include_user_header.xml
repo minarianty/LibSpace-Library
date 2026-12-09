@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="60dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="14dp"
+    android:paddingEnd="12dp"
+    android:background="#FFFFFF"
+    android:elevation="2dp">
+    <ImageView
+        android:layout_width="94dp"
+        android:layout_height="34dp"
+        android:src="@drawable/libspace_logo_horizontal"
+        android:scaleType="fitCenter"
+        android:contentDescription="Logo LibSpace" />
+    <TextView
+        android:id="@+id/tvHeaderTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="8dp"
+        android:text="LibSpace"
+        android:textColor="#3D568F"
+        android:textSize="12sp"
+        android:fontFamily="@font/poppins_bold"
+        android:maxLines="1"
+        android:ellipsize="end" />
+    <ImageView
+        android:id="@+id/btnHeaderNotifications"
+        android:layout_width="42dp"
+        android:layout_height="42dp"
+        android:padding="11dp"
+        android:src="@drawable/ic_notification"
+        app:tint="#3D568F"
+        android:contentDescription="Notifikasi"
+        android:clickable="true"
+        android:focusable="true" />
+    <TextView
+        android:id="@+id/btnHeaderProfile"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="4dp"
+        android:gravity="center"
+        android:text="A"
+        android:textColor="#FFFFFF"
+        android:textSize="13sp"
+        android:fontFamily="@font/poppins_bold"
+        android:background="#3D568F"
+        android:clickable="true"
+        android:focusable="true"
+        android:contentDescription="Profil" />
+</LinearLayout>

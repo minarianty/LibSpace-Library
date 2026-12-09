@@ -1,0 +1,704 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FDFDF5">
+
+    <!-- ================= HEADER ================= -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:background="#FFFFFF"
+        android:elevation="2dp">
+
+        <ImageView
+            android:layout_width="105dp"
+            android:layout_height="36dp"
+            android:src="@drawable/libspace_logo_horizontal"
+            android:scaleType="fitCenter"
+            android:contentDescription="Logo LibSpace"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="Katalog"
+            android:textColor="#3D568F"
+            android:textSize="12sp"
+            android:fontFamily="@font/poppins_bold"/>
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1"/>
+
+        <ImageView
+            android:id="@+id/btnNotifications"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:padding="12dp"
+            android:src="@drawable/ic_notification"
+            app:tint="#3D568F"
+            android:contentDescription="Notifikasi"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <TextView
+            android:id="@+id/btnProfile"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="5dp"
+            android:gravity="center"
+            android:text="A"
+            android:contentDescription="Profil"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp"
+            android:fontFamily="@font/poppins_bold"
+            android:background="#3D568F"
+            android:clickable="true"
+            android:focusable="true"/>
+
+    </LinearLayout>
+
+    <!-- ================= SCROLLABLE CONTENT ================= -->
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scrollCatalog"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:clipToPadding="false"
+        android:overScrollMode="never">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- ================= SEARCH BAR ================= -->
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginStart="15dp"
+                android:layout_marginEnd="15dp"
+                android:layout_marginTop="12dp"
+                app:cardCornerRadius="11dp"
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardElevation="0dp"
+                app:strokeColor="#DCE3F2"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="6dp">
+
+                    <ImageView
+                        android:layout_width="22dp"
+                        android:layout_height="22dp"
+                        android:src="@drawable/ic_search"
+                        app:tint="#64748B"
+                        android:contentDescription="Cari buku"/>
+
+                    <EditText
+                        android:id="@+id/etSearch"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:layout_marginStart="8dp"
+                        android:hint="Judul, penulis, atau ISBN..."
+                        android:textSize="11sp"
+                        android:textColor="#1E293B"
+                        android:textColorHint="#94A3B8"
+                        android:fontFamily="@font/poppins_regular"
+                        android:background="@null"
+                        android:singleLine="true"
+                        android:inputType="text"
+                        android:importantForAutofill="no"
+                        android:imeOptions="actionSearch"/>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnFilter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="Filter"
+                        android:textColor="#3D568F"
+                        android:textSize="10sp"
+                        android:fontFamily="@font/poppins_bold"
+                        android:textAllCaps="false"
+                        android:insetTop="5dp"
+                        android:insetBottom="5dp"
+                        android:minWidth="5dp"
+                        app:backgroundTint="#DEE8FF"
+                        app:cornerRadius="8dp"/>
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ================= FILTER CONTENT ================= -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="15dp"
+                android:paddingEnd="15dp"
+                android:paddingTop="10dp">
+
+                <!-- CATEGORY -->
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Kategori Buku"
+                    android:textColor="#1E293B"
+                    android:textSize="11sp"
+                    android:fontFamily="@font/poppins_bold"/>
+
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:scrollbars="none"
+                    android:overScrollMode="never">
+
+                    <com.google.android.material.chip.ChipGroup
+                        android:id="@+id/chipGroupCategory"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:singleSelection="true"
+                        app:selectionRequired="true"
+                        app:singleLine="true"
+                        app:chipSpacingHorizontal="5dp">
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/chipAll"
+                            style="@style/Widget.MaterialComponents.Chip.Choice"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Semua"
+                            android:textSize="10sp"
+                            android:fontFamily="@font/poppins_bold"
+                            android:textColor="#FFFFFF"
+                            android:checked="true"
+                            app:chipBackgroundColor="#3D568F"
+                            app:chipStrokeWidth="0dp"
+                            app:checkedIconVisible="false"/>
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/chipEducation"
+                            style="@style/Widget.MaterialComponents.Chip.Choice"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Pendidikan"
+                            android:textSize="10sp"
+                            android:fontFamily="@font/poppins_regular"
+                            android:textColor="#3D568F"
+                            app:chipBackgroundColor="#FFFFFF"
+                            app:chipStrokeColor="#DCE3F2"
+                            app:chipStrokeWidth="1dp"
+                            app:checkedIconVisible="false"/>
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/chipTechnology"
+                            style="@style/Widget.MaterialComponents.Chip.Choice"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Teknologi"
+                            android:textSize="10sp"
+                            android:fontFamily="@font/poppins_regular"
+                            android:textColor="#3D568F"
+                            app:chipBackgroundColor="#FFFFFF"
+                            app:chipStrokeColor="#DCE3F2"
+                            app:chipStrokeWidth="1dp"
+                            app:checkedIconVisible="false"/>
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/chipFiction"
+                            style="@style/Widget.MaterialComponents.Chip.Choice"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Fiksi"
+                            android:textSize="10sp"
+                            android:fontFamily="@font/poppins_regular"
+                            android:textColor="#3D568F"
+                            app:chipBackgroundColor="#FFFFFF"
+                            app:chipStrokeColor="#DCE3F2"
+                            app:chipStrokeWidth="1dp"
+                            app:checkedIconVisible="false"/>
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/chipHistory"
+                            style="@style/Widget.MaterialComponents.Chip.Choice"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Sejarah"
+                            android:textSize="10sp"
+                            android:fontFamily="@font/poppins_regular"
+                            android:textColor="#3D568F"
+                            app:chipBackgroundColor="#FFFFFF"
+                            app:chipStrokeColor="#DCE3F2"
+                            app:chipStrokeWidth="1dp"
+                            app:checkedIconVisible="false"/>
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/chipScience"
+                            style="@style/Widget.MaterialComponents.Chip.Choice"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Sains"
+                            android:textSize="10sp"
+                            android:fontFamily="@font/poppins_regular"
+                            android:textColor="#3D568F"
+                            app:chipBackgroundColor="#FFFFFF"
+                            app:chipStrokeColor="#DCE3F2"
+                            app:chipStrokeWidth="1dp"
+                            app:checkedIconVisible="false"/>
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/chipOthers"
+                            style="@style/Widget.MaterialComponents.Chip.Choice"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Lainnya"
+                            android:textSize="10sp"
+                            android:fontFamily="@font/poppins_regular"
+                            android:textColor="#3D568F"
+                            app:chipBackgroundColor="#FFFFFF"
+                            app:chipStrokeColor="#DCE3F2"
+                            app:chipStrokeWidth="1dp"
+                            app:checkedIconVisible="false"/>
+
+                    </com.google.android.material.chip.ChipGroup>
+
+                </HorizontalScrollView>
+
+                <!-- FORMAT FILTER -->
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:text="Format Buku"
+                    android:textColor="#1E293B"
+                    android:textSize="11sp"
+                    android:fontFamily="@font/poppins_bold"/>
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/chipGroupFormat"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:singleSelection="true"
+                    app:selectionRequired="true"
+                    app:singleLine="true"
+                    app:chipSpacingHorizontal="5dp">
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipFormatAll"
+                        style="@style/Widget.MaterialComponents.Chip.Choice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Semua"
+                        android:textSize="10sp"
+                        android:fontFamily="@font/poppins_bold"
+                        android:textColor="#FFFFFF"
+                        android:checked="true"
+                        app:chipBackgroundColor="#3D568F"
+                        app:chipStrokeWidth="0dp"
+                        app:checkedIconVisible="false"/>
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipEbook"
+                        style="@style/Widget.MaterialComponents.Chip.Choice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="E-book"
+                        android:textSize="10sp"
+                        android:fontFamily="@font/poppins_regular"
+                        android:textColor="#3D568F"
+                        app:chipBackgroundColor="#FFFFFF"
+                        app:chipStrokeColor="#DCE3F2"
+                        app:chipStrokeWidth="1dp"
+                        app:checkedIconVisible="false"/>
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipPhysical"
+                        style="@style/Widget.MaterialComponents.Chip.Choice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Fisik"
+                        android:textSize="10sp"
+                        android:fontFamily="@font/poppins_regular"
+                        android:textColor="#3D568F"
+                        app:chipBackgroundColor="#FFFFFF"
+                        app:chipStrokeColor="#DCE3F2"
+                        app:chipStrokeWidth="1dp"
+                        app:checkedIconVisible="false"/>
+
+                </com.google.android.material.chip.ChipGroup>
+
+                <!-- AVAILABILITY FILTER -->
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:text="Status Ketersediaan"
+                    android:textColor="#1E293B"
+                    android:textSize="11sp"
+                    android:fontFamily="@font/poppins_bold"/>
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/chipGroupStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:singleSelection="true"
+                    app:selectionRequired="true"
+                    app:singleLine="true"
+                    app:chipSpacingHorizontal="5dp">
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipStatusAll"
+                        style="@style/Widget.MaterialComponents.Chip.Choice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Semua"
+                        android:textSize="10sp"
+                        android:fontFamily="@font/poppins_bold"
+                        android:textColor="#FFFFFF"
+                        android:checked="true"
+                        app:chipBackgroundColor="#3D568F"
+                        app:chipStrokeWidth="0dp"
+                        app:checkedIconVisible="false"/>
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipAvailable"
+                        style="@style/Widget.MaterialComponents.Chip.Choice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Tersedia"
+                        android:textSize="10sp"
+                        android:fontFamily="@font/poppins_regular"
+                        android:textColor="#3D568F"
+                        app:chipBackgroundColor="#FFFFFF"
+                        app:chipStrokeColor="#DCE3F2"
+                        app:chipStrokeWidth="1dp"
+                        app:checkedIconVisible="false"/>
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipBorrowed"
+                        style="@style/Widget.MaterialComponents.Chip.Choice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Sedang Dipinjam"
+                        android:textSize="10sp"
+                        android:fontFamily="@font/poppins_regular"
+                        android:textColor="#3D568F"
+                        app:chipBackgroundColor="#FFFFFF"
+                        app:chipStrokeColor="#DCE3F2"
+                        app:chipStrokeWidth="1dp"
+                        app:checkedIconVisible="false"/>
+
+                </com.google.android.material.chip.ChipGroup>
+
+                <!-- SORTING -->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Urutkan berdasarkan"
+                        android:textColor="#64748B"
+                        android:textSize="10sp"
+                        android:fontFamily="@font/poppins_regular"/>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnSort"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="Terbaru  ▾"
+                        android:textColor="#3D568F"
+                        android:textSize="10sp"
+                        android:fontFamily="@font/poppins_bold"
+                        android:textAllCaps="false"
+                        android:insetTop="0dp"
+                        android:insetBottom="0dp"
+                        android:minWidth="0dp"
+                        app:backgroundTint="#DEE8FF"
+                        app:cornerRadius="8dp"/>
+
+                </LinearLayout>
+
+                <!-- RESULT COUNT -->
+
+                <TextView
+                    android:id="@+id/tvResultCount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="7dp"
+                    android:text="Menampilkan 8 buku"
+                    android:textColor="#64748B"
+                    android:textSize="10sp"
+                    android:fontFamily="@font/poppins_regular"/>
+
+            </LinearLayout>
+
+            <!-- ================= BOOK RECYCLERVIEW ================= -->
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvBooks"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:paddingBottom="10dp"
+                android:clipToPadding="false"
+                android:overScrollMode="never"
+                android:nestedScrollingEnabled="false"/>
+
+            <!-- ================= CATALOG FOOTER ================= -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="15dp"
+                android:paddingEnd="15dp"
+                android:paddingTop="12dp"
+                android:paddingBottom="18dp">
+
+                <TextView
+                    android:id="@+id/tvTotalBooks"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Total koleksi: 8 buku"
+                    android:textColor="#3D568F"
+                    android:textSize="12sp"
+                    android:fontFamily="@font/poppins_bold"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Kamu telah melihat seluruh koleksi sementara."
+                    android:textColor="#64748B"
+                    android:textSize="10sp"
+                    android:fontFamily="@font/poppins_regular"/>
+
+                <ProgressBar
+                    android:id="@+id/progressCatalog"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="6dp"
+                    android:layout_marginTop="10dp"
+                    android:max="100"
+                    android:progress="100"
+                    android:indeterminate="false"
+                    android:progressTint="#3D568F"
+                    android:progressBackgroundTint="#DCE3F2"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnLoadMore"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="12dp"
+                    android:text="Muat Lebih Banyak"
+                    android:textColor="#3D568F"
+                    android:textSize="11sp"
+                    android:fontFamily="@font/poppins_bold"
+                    android:textAllCaps="false"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    app:backgroundTint="#EAF3B2"
+                    app:cornerRadius="10dp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- ================= BOTTOM NAVIGATION ================= -->
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E2E8F0"/>
+
+    <LinearLayout
+        android:id="@+id/bottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="#FFFFFF">
+
+        <!-- BERANDA -->
+
+        <LinearLayout
+            android:id="@+id/navHome"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="23dp"
+                android:layout_height="23dp"
+                android:src="@drawable/ic_home"
+                app:tint="#64748B"
+                android:contentDescription="Beranda"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Beranda"
+                android:textSize="9sp"
+                android:textColor="#64748B"
+                android:fontFamily="@font/poppins_regular"/>
+
+        </LinearLayout>
+
+        <!-- KATALOG -->
+
+        <LinearLayout
+            android:id="@+id/navCatalog"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="23dp"
+                android:layout_height="23dp"
+                android:src="@drawable/ic_catalog"
+                app:tint="#3D568F"
+                android:contentDescription="Katalog"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Katalog"
+                android:textSize="9sp"
+                android:textColor="#3D568F"
+                android:fontFamily="@font/poppins_bold"/>
+
+        </LinearLayout>
+
+        <!-- PEMINJAMAN -->
+
+        <LinearLayout
+            android:id="@+id/navBorrow"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="23dp"
+                android:layout_height="23dp"
+                android:src="@drawable/ic_borrow"
+                app:tint="#64748B"
+                android:contentDescription="Peminjaman"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Peminjaman"
+                android:textSize="9sp"
+                android:textColor="#64748B"
+                android:fontFamily="@font/poppins_regular"/>
+
+        </LinearLayout>
+
+        <!-- NOTIFIKASI -->
+
+        <LinearLayout
+            android:id="@+id/navNotifications"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="23dp"
+                android:layout_height="23dp"
+                android:src="@drawable/ic_notification"
+                app:tint="#64748B"
+                android:contentDescription="Notifikasi"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Notifikasi"
+                android:textSize="9sp"
+                android:textColor="#64748B"
+                android:fontFamily="@font/poppins_regular"/>
+
+        </LinearLayout>
+
+        <!-- PROFIL -->
+
+        <LinearLayout
+            android:id="@+id/navProfile"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="23dp"
+                android:layout_height="23dp"
+                android:src="@drawable/ic_profile"
+                app:tint="#64748B"
+                android:contentDescription="Profil"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Profil"
+                android:textSize="9sp"
+                android:textColor="#64748B"
+                android:fontFamily="@font/poppins_regular"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#FDFDF5">
+    <include layout="@layout/include_user_header" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="15dp">
+            <Button android:id="@+id/btnNotificationsBack" android:layout_width="wrap_content" android:layout_height="38dp" android:text="‹  Kembali" android:textAllCaps="false" android:textColor="#3D568F" android:backgroundTint="#DEE8FF" android:textSize="10sp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Pusat Notifikasi" android:textColor="#1E293B" android:textSize="20sp" android:fontFamily="@font/poppins_bold"/>
+            <Button android:id="@+id/btnMarkAllRead" android:layout_width="wrap_content" android:layout_height="38dp" android:layout_gravity="end" android:layout_marginTop="6dp" android:backgroundTint="#DEE8FF" android:text="Tandai Semua Dibaca" android:textAllCaps="false" android:textColor="#3D568F" android:textSize="9sp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+                <Button android:id="@+id/btnFilterAll" android:layout_width="0dp" android:layout_height="38dp" android:layout_weight="1" android:layout_marginEnd="3dp" android:backgroundTint="#3D568F" android:text="Semua" android:textAllCaps="false" android:textColor="#FFFFFF" android:textSize="9sp"/>
+                <Button android:id="@+id/btnFilterUnread" android:layout_width="0dp" android:layout_height="38dp" android:layout_weight="1" android:layout_marginHorizontal="3dp" android:backgroundTint="#DEE8FF" android:text="Belum Dibaca" android:textAllCaps="false" android:textColor="#3D568F" android:textSize="9sp"/>
+                <Button android:id="@+id/btnFilterRead" android:layout_width="0dp" android:layout_height="38dp" android:layout_weight="1" android:layout_marginStart="3dp" android:backgroundTint="#DEE8FF" android:text="Dibaca" android:textAllCaps="false" android:textColor="#3D568F" android:textSize="9sp"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/notificationContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="14dp"/>
+        </LinearLayout>
+    </ScrollView>
+    <include layout="@layout/include_user_bottom_nav" />
+</LinearLayout>

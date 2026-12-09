@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#FDFDF5">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="58dp" android:gravity="center_vertical" android:paddingHorizontal="14dp" android:background="#FFFFFF">
+        <Button android:id="@+id/btnLoanBack" android:layout_width="44dp" android:layout_height="42dp" android:backgroundTint="#DEE8FF" android:text="‹" android:textColor="#3D568F" android:textSize="20sp"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="Detail Peminjaman" android:textColor="#1E293B" android:textSize="15sp" android:fontFamily="@font/poppins_bold"/>
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
+            <TextView android:id="@+id/tvLoanDetailType" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="E-book Aktif" android:textColor="#3D568F" android:textSize="11sp" android:fontFamily="@font/poppins_bold"/>
+            <TextView android:id="@+id/tvLoanDetailTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Judul Buku" android:textColor="#1E293B" android:textSize="20sp" android:fontFamily="@font/poppins_bold"/>
+            <TextView android:id="@+id/tvLoanDetailId" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="#EB-2024-8891" android:textColor="#64748B" android:textSize="11sp"/>
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" app:cardCornerRadius="16dp" app:cardBackgroundColor="#FFFFFF" app:strokeColor="#E2E8F0" app:strokeWidth="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Informasi Peminjaman" android:textColor="#1E293B" android:textSize="14sp" android:fontFamily="@font/poppins_bold"/>
+                    <TextView android:id="@+id/tvLoanDetailDates" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Tanggal pinjam dan jatuh tempo" android:textColor="#64748B" android:textSize="11sp"/>
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Ketentuan: E-book 14 hari dengan 1 kali perpanjangan otomatis 7 hari. Buku fisik Member maksimal 3 buku selama 7 hari." android:textColor="#64748B" android:textSize="11sp" android:lineSpacingExtra="3dp"/>
+                    <Button android:id="@+id/btnCopyLoanId" android:layout_width="wrap_content" android:layout_height="38dp" android:layout_marginTop="12dp" android:backgroundTint="#DEE8FF" android:text="Salin ID Peminjaman" android:textAllCaps="false" android:textColor="#3D568F" android:textSize="10sp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <Button android:id="@+id/btnLoanPrimary" android:layout_width="match_parent" android:layout_height="50dp" android:layout_marginTop="18dp" android:backgroundTint="#3D568F" android:text="Lanjut Baca Sekarang" android:textAllCaps="false" android:textColor="#FFFFFF" android:textSize="12sp" android:fontFamily="@font/poppins_bold"/>
+            <Button android:id="@+id/btnLoanSecondary" android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginTop="8dp" android:backgroundTint="#DEE8FF" android:text="Ajukan Perpanjangan" android:textAllCaps="false" android:textColor="#3D568F" android:textSize="11sp"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

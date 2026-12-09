@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#FDFDF5">
+    <include layout="@layout/include_user_header" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Profil Pengguna" android:textColor="#1E293B" android:textSize="20sp" android:fontFamily="@font/poppins_bold"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:padding="16dp" android:background="#FFFFFF" android:orientation="vertical">
+                <TextView android:id="@+id/tvProfileName" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Nama Pengguna" android:textColor="#1E293B" android:textSize="17sp" android:fontFamily="@font/poppins_bold"/>
+                <TextView android:id="@+id/tvProfileEmail" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="email@example.com" android:textColor="#64748B" android:textSize="11sp"/>
+                <TextView android:id="@+id/tvProfilePhone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Nomor telepon" android:textColor="#64748B" android:textSize="11sp"/>
+                <TextView android:id="@+id/tvProfileStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Non-Member" android:textColor="#3D568F" android:textSize="11sp" android:fontFamily="@font/poppins_bold"/>
+                <Button android:id="@+id/btnEditProfile" android:layout_width="match_parent" android:layout_height="42dp" android:layout_marginTop="12dp" android:backgroundTint="#DEE8FF" android:text="Informasi Pribadi &amp; Edit Profil" android:textAllCaps="false" android:textColor="#3D568F" android:textSize="10sp"/>
+            </LinearLayout>
+            <Button android:id="@+id/btnProfileMembership" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="12dp" android:backgroundTint="#FFFFFF" android:text="Keanggotaan &amp; Kartu Digital" android:textAllCaps="false" android:textColor="#3D568F" android:textSize="11sp"/>
+            <Button android:id="@+id/btnProfileFavorites" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="8dp" android:backgroundTint="#FFFFFF" android:text="Buku Favorit" android:textAllCaps="false" android:textColor="#3D568F" android:textSize="11sp"/>
+            <Button android:id="@+id/btnProfileHistory" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="8dp" android:backgroundTint="#FFFFFF" android:text="Riwayat Peminjaman" android:textAllCaps="false" android:textColor="#3D568F" android:textSize="11sp"/>
+            <Button android:id="@+id/btnProfileFines" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="8dp" android:backgroundTint="#FFFFFF" android:text="Denda Saya" android:textAllCaps="false" android:textColor="#3D568F" android:textSize="11sp"/>
+            <Button android:id="@+id/btnProfileLogout" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="18dp" android:backgroundTint="#FFDDDA" android:text="Keluar dari Akun" android:textAllCaps="false" android:textColor="#9A3030" android:textSize="11sp" android:fontFamily="@font/poppins_bold"/>
+        </LinearLayout>
+    </ScrollView>
+    <include layout="@layout/include_user_bottom_nav" />
+</LinearLayout>

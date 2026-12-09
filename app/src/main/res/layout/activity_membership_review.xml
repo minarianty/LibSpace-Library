@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#FDFDF5" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Langkah 2 dari 2: Tinjau &amp; Konfirmasi" android:textColor="#3D568F" android:textSize="12sp" android:fontFamily="@font/poppins_bold"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Periksa kembali data pengajuan keanggotaan Anda." android:textColor="#1E293B" android:textSize="19sp" android:fontFamily="@font/poppins_bold"/>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" app:cardCornerRadius="14dp" app:cardBackgroundColor="#FFFFFF" app:strokeColor="#E2E8F0" app:strokeWidth="1dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Data Pribadi" android:textColor="#3D568F" android:textSize="14sp" android:fontFamily="@font/poppins_bold"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Nama Lengkap" android:textColor="#64748B" android:textSize="10sp"/>
+                <TextView android:id="@+id/tvReviewName" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" android:textColor="#1E293B" android:textSize="12sp" android:fontFamily="@font/poppins_bold"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Email" android:textColor="#64748B" android:textSize="10sp"/>
+                <TextView android:id="@+id/tvReviewEmail" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" android:textColor="#1E293B" android:textSize="12sp"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Nomor WhatsApp" android:textColor="#64748B" android:textSize="10sp"/>
+                <TextView android:id="@+id/tvReviewPhone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" android:textColor="#1E293B" android:textSize="12sp"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Alamat" android:textColor="#64748B" android:textSize="10sp"/>
+                <TextView android:id="@+id/tvReviewAddress" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" android:textColor="#1E293B" android:textSize="12sp"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" app:cardCornerRadius="14dp" app:cardBackgroundColor="#FFFFFF" app:strokeColor="#E2E8F0" app:strokeWidth="1dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Identitas &amp; Berkas" android:textColor="#3D568F" android:textSize="14sp" android:fontFamily="@font/poppins_bold"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Jenis Identitas" android:textColor="#64748B" android:textSize="10sp"/>
+                <TextView android:id="@+id/tvReviewIdentityType" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" android:textColor="#1E293B" android:textSize="12sp" android:fontFamily="@font/poppins_bold"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Nomor Identitas" android:textColor="#64748B" android:textSize="10sp"/>
+                <TextView android:id="@+id/tvReviewIdentityNumber" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" android:textColor="#1E293B" android:textSize="12sp"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:padding="10dp" android:background="#DEE8FF" android:text="Foto/scan identitas akan ditambahkan pada integrasi Firebase Storage." android:textColor="#243E76" android:textSize="10sp"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <CheckBox android:id="@+id/cbReviewAgreement" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Saya menyatakan bahwa data yang diisi benar dan dapat dipertanggungjawabkan." android:textColor="#64748B" android:textSize="10sp"/>
+        <Button android:id="@+id/btnReviewEdit" android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginTop="10dp" android:backgroundTint="#DEE8FF" android:text="Kembali ke Formulir" android:textAllCaps="false" android:textColor="#3D568F" android:textSize="11sp"/>
+        <Button android:id="@+id/btnReviewSubmit" android:layout_width="match_parent" android:layout_height="50dp" android:layout_marginTop="8dp" android:backgroundTint="#3D568F" android:text="Kirim Pengajuan Sekarang" android:textAllCaps="false" android:textColor="#FFFFFF" android:textSize="12sp" android:fontFamily="@font/poppins_bold"/>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#FDFDF5">
+    <include layout="@layout/include_user_header" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="15dp">
+            <TextView android:id="@+id/tvBorrowGreeting" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Peminjaman Saya" android:textColor="#1E293B" android:textSize="19sp" android:fontFamily="@font/poppins_bold"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="Kelola dan pantau seluruh aktivitas peminjaman Anda." android:textColor="#64748B" android:textSize="10sp"/>
+            <LinearLayout android:id="@+id/borrowFineBanner" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="vertical" android:padding="12dp" android:background="#FFDDDA">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Terdapat Denda Belum Lunas" android:textColor="#9A3030" android:textSize="12sp" android:fontFamily="@font/poppins_bold"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Selesaikan pembayaran sebelum membuat peminjaman baru." android:textColor="#9A3030" android:textSize="10sp"/>
+                <Button android:id="@+id/btnOpenFineDetail" android:layout_width="wrap_content" android:layout_height="38dp" android:layout_marginTop="4dp" android:backgroundTint="#FFFFFF" android:text="Lihat Rincian Denda" android:textAllCaps="false" android:textColor="#9A3030" android:textSize="10sp"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+                <com.google.android.material.card.MaterialCardView android:layout_width="0dp" android:layout_height="74dp" android:layout_weight="1" android:layout_marginEnd="4dp" app:cardCornerRadius="12dp" app:cardBackgroundColor="#FFFFFF" app:strokeColor="#E2E8F0" app:strokeWidth="1dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/tvBorrowEbookCount" android:text="0 / 3" android:textColor="#3D568F" android:textSize="18sp" android:fontFamily="@font/poppins_bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="E-book Aktif" android:textColor="#64748B" android:textSize="9sp"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:layout_width="0dp" android:layout_height="74dp" android:layout_weight="1" android:layout_marginStart="4dp" app:cardCornerRadius="12dp" app:cardBackgroundColor="#FFFFFF" app:strokeColor="#E2E8F0" app:strokeWidth="1dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/tvBorrowPhysicalCount" android:text="0 / 3" android:textColor="#3D568F" android:textSize="18sp" android:fontFamily="@font/poppins_bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Buku Fisik" android:textColor="#64748B" android:textSize="9sp"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:orientation="horizontal">
+                <Button android:id="@+id/btnTabEbook" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:layout_marginEnd="3dp" android:backgroundTint="#3D568F" android:text="E-book" android:textAllCaps="false" android:textColor="#FFFFFF" android:textSize="10sp"/>
+                <Button android:id="@+id/btnTabPhysical" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:layout_marginHorizontal="3dp" android:backgroundTint="#DEE8FF" android:text="Buku Fisik" android:textAllCaps="false" android:textColor="#3D568F" android:textSize="10sp"/>
+                <Button android:id="@+id/btnTabBorrowHistory" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:layout_marginStart="3dp" android:backgroundTint="#DEE8FF" android:text="Riwayat" android:textAllCaps="false" android:textColor="#3D568F" android:textSize="10sp"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/panelEbook" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" app:cardCornerRadius="14dp" app:cardBackgroundColor="#FFFFFF" app:strokeColor="#E2E8F0" app:strokeWidth="1dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="14dp">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="E-BOOK AKTIF" android:textColor="#3D568F" android:textSize="9sp" android:fontFamily="@font/poppins_bold"/>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Rekayasa Perangkat Lunak Modern: Teori &amp; Praktik" android:textColor="#1E293B" android:textSize="13sp" android:fontFamily="@font/poppins_bold"/>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Dr. Eng. Pratama • Batas kembali 26 Okt 2024" android:textColor="#64748B" android:textSize="10sp"/>
+                        <Button android:id="@+id/btnEbookLoanDetail" android:layout_width="match_parent" android:layout_height="42dp" android:layout_marginTop="10dp" android:backgroundTint="#DEE8FF" android:text="Lihat Detail / Lanjut Baca" android:textAllCaps="false" android:textColor="#3D568F" android:textSize="10sp"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/panelPhysical" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" app:cardCornerRadius="14dp" app:cardBackgroundColor="#FFFFFF" app:strokeColor="#E2E8F0" app:strokeWidth="1dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="14dp">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="BUKU FISIK • MEMBER AKTIF" android:textColor="#3D568F" android:textSize="9sp" android:fontFamily="@font/poppins_bold"/>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Sistem Basis Data Konseptual &amp; Relasional" android:textColor="#1E293B" android:textSize="13sp" android:fontFamily="@font/poppins_bold"/>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Rak B-04 • Dipinjam 18 Okt 2024 • Jatuh tempo 25 Okt 2024" android:textColor="#64748B" android:textSize="10sp"/>
+                        <Button android:id="@+id/btnPhysicalLoanDetail" android:layout_width="match_parent" android:layout_height="42dp" android:layout_marginTop="10dp" android:backgroundTint="#DEE8FF" android:text="Detail Peminjaman Buku Fisik" android:textAllCaps="false" android:textColor="#3D568F" android:textSize="10sp"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/panelBorrowHistory" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="Riwayat Peminjaman" android:textColor="#1E293B" android:textSize="14sp" android:fontFamily="@font/poppins_bold"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Lihat daftar peminjaman yang sudah selesai maupun dibatalkan." android:textColor="#64748B" android:textSize="10sp"/>
+                <Button android:id="@+id/btnHistoryLoanDetail" android:layout_width="match_parent" android:layout_height="42dp" android:layout_marginTop="10dp" android:backgroundTint="#DEE8FF" android:text="Buka Riwayat Lengkap" android:textAllCaps="false" android:textColor="#3D568F" android:textSize="10sp"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <include layout="@layout/include_user_bottom_nav" />
+</LinearLayout>

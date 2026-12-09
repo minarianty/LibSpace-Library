@@ -1,0 +1,793 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FDFDF5">
+
+    <!-- ================= HEADER ================= -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="12dp"
+        android:background="#FFFFFF"
+        android:elevation="2dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBack"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:text="‹"
+            android:textSize="30sp"
+            android:textColor="#3D568F"
+            android:backgroundTint="#FFFFFF"
+            android:minWidth="0dp"
+            android:fontFamily="@font/poppins_bold"
+            app:cornerRadius="22dp"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Detail Buku"
+            android:textColor="#243E76"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/poppins_bold"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:gravity="center"
+            android:text="A"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:fontFamily="@font/poppins_bold"
+            android:background="#3D568F"/>
+
+    </LinearLayout>
+
+    <!-- ================= SCROLL CONTENT ================= -->
+
+    <ScrollView
+        android:id="@+id/scrollDetail"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:clipToPadding="false"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- TOP ACTION -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tvShelfInfo"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Kode koleksi"
+                    android:textSize="10sp"
+                    android:textColor="#646C80"
+                    android:fontFamily="@font/poppins_regular"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnFavorite"
+                    android:layout_width="wrap_content"
+                    android:layout_height="38dp"
+                    android:text="♡ Favorit"
+                    android:textSize="10sp"
+                    android:textColor="#243E76"
+                    android:fontFamily="@font/poppins_bold"
+                    android:backgroundTint="#E7EEFF"
+                    android:minWidth="0dp"
+                    app:cornerRadius="18dp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnShare"
+                    android:layout_width="wrap_content"
+                    android:layout_height="38dp"
+                    android:layout_marginStart="5dp"
+                    android:text="Bagikan"
+                    android:textSize="10sp"
+                    android:textColor="#243E76"
+                    android:fontFamily="@font/poppins_bold"
+                    android:backgroundTint="#E7EEFF"
+                    android:minWidth="0dp"
+                    app:cornerRadius="18dp"/>
+
+            </LinearLayout>
+
+            <!-- BOOK COVER -->
+
+            <ImageView
+                android:id="@+id/ivBookCover"
+                android:layout_width="190dp"
+                android:layout_height="250dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="18dp"
+                android:layout_marginBottom="14dp"
+                android:scaleType="fitCenter"
+                android:background="#F1F3F9"
+                android:contentDescription="Cover buku"/>
+
+            <!-- FORMAT -->
+
+            <TextView
+                android:id="@+id/tvBookFormat"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:paddingHorizontal="14dp"
+                android:paddingVertical="7dp"
+                android:background="#D7E2FF"
+                android:text="Format buku"
+                android:textColor="#243E76"
+                android:textSize="11sp"
+                android:fontFamily="@font/poppins_bold"/>
+
+            <!-- AVAILABILITY -->
+
+            <TextView
+                android:id="@+id/tvAvailability"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="7dp"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp"
+                android:background="#EAF3B2"
+                android:text="Tersedia"
+                android:textColor="#434A1A"
+                android:textSize="11sp"
+                android:fontFamily="@font/poppins_bold"/>
+
+            <!-- BOOK TITLE -->
+
+            <TextView
+                android:id="@+id/tvBookTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:gravity="center"
+                android:text="Judul Buku"
+                android:textColor="#17233D"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/poppins_bold"/>
+
+            <TextView
+                android:id="@+id/tvBookAuthor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:gravity="center"
+                android:text="Penulis"
+                android:textColor="#3D568F"
+                android:textSize="14sp"
+                android:fontFamily="@font/poppins_regular"/>
+
+            <TextView
+                android:id="@+id/tvBookCategory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="Kategori"
+                android:textColor="#747781"
+                android:textSize="11sp"
+                android:fontFamily="@font/poppins_regular"/>
+
+            <!-- RATING -->
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="★"
+                    android:textColor="#E7A900"
+                    android:textSize="20sp"/>
+
+                <TextView
+                    android:id="@+id/tvRating"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:text="—"
+                    android:textColor="#17233D"
+                    android:textStyle="bold"
+                    android:textSize="13sp"
+                    android:fontFamily="@font/poppins_bold"/>
+
+                <TextView
+                    android:id="@+id/tvReviewCount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="7dp"
+                    android:text="Belum ada ulasan"
+                    android:textColor="#747781"
+                    android:textSize="10sp"
+                    android:fontFamily="@font/poppins_regular"/>
+
+            </LinearLayout>
+
+            <!-- METADATA ROW 1 -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:orientation="horizontal">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="0dp"
+                    android:layout_height="76dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="6dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardBackgroundColor="#FFFFFF"
+                    app:cardElevation="1dp"
+                    app:strokeColor="#E7EEFF"
+                    app:strokeWidth="1dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:padding="12dp"
+                        android:orientation="vertical"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Penerbit"
+                            android:textSize="10sp"
+                            android:textColor="#747781"
+                            android:fontFamily="@font/poppins_regular"/>
+
+                        <TextView
+                            android:id="@+id/tvPublisher"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Belum tersedia"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            android:textColor="#17233D"
+                            android:fontFamily="@font/poppins_bold"/>
+
+                    </LinearLayout>
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="0dp"
+                    android:layout_height="76dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="6dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardBackgroundColor="#FFFFFF"
+                    app:cardElevation="1dp"
+                    app:strokeColor="#E7EEFF"
+                    app:strokeWidth="1dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:padding="12dp"
+                        android:orientation="vertical"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Tahun Terbit"
+                            android:textSize="10sp"
+                            android:textColor="#747781"
+                            android:fontFamily="@font/poppins_regular"/>
+
+                        <TextView
+                            android:id="@+id/tvYear"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Belum tersedia"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            android:textColor="#17233D"
+                            android:fontFamily="@font/poppins_bold"/>
+
+                    </LinearLayout>
+
+                </com.google.android.material.card.MaterialCardView>
+
+            </LinearLayout>
+
+            <!-- METADATA ROW 2 -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="0dp"
+                    android:layout_height="76dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="6dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardBackgroundColor="#FFFFFF"
+                    app:cardElevation="1dp"
+                    app:strokeColor="#E7EEFF"
+                    app:strokeWidth="1dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:padding="12dp"
+                        android:orientation="vertical"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Halaman"
+                            android:textSize="10sp"
+                            android:textColor="#747781"
+                            android:fontFamily="@font/poppins_regular"/>
+
+                        <TextView
+                            android:id="@+id/tvPages"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Belum tersedia"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            android:textColor="#17233D"
+                            android:fontFamily="@font/poppins_bold"/>
+
+                    </LinearLayout>
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="0dp"
+                    android:layout_height="76dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="6dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardBackgroundColor="#FFFFFF"
+                    app:cardElevation="1dp"
+                    app:strokeColor="#E7EEFF"
+                    app:strokeWidth="1dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:padding="12dp"
+                        android:orientation="vertical"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Bahasa"
+                            android:textSize="10sp"
+                            android:textColor="#747781"
+                            android:fontFamily="@font/poppins_regular"/>
+
+                        <TextView
+                            android:id="@+id/tvLanguage"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Belum tersedia"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            android:textColor="#17233D"
+                            android:fontFamily="@font/poppins_bold"/>
+
+                    </LinearLayout>
+
+                </com.google.android.material.card.MaterialCardView>
+
+            </LinearLayout>
+
+            <!-- ISBN -->
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                app:cardCornerRadius="10dp"
+                app:cardBackgroundColor="#F0F3FF"
+                app:cardElevation="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="13dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ISBN:"
+                        android:textColor="#646C80"
+                        android:textSize="11sp"
+                        android:fontFamily="@font/poppins_regular"/>
+
+                    <TextView
+                        android:id="@+id/tvIsbn"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="end"
+                        android:text="Belum tersedia"
+                        android:textColor="#17233D"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/poppins_bold"/>
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- SYNOPSIS -->
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                app:cardCornerRadius="14dp"
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardElevation="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Sinopsis Buku"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#17233D"
+                        android:fontFamily="@font/poppins_bold"/>
+
+                    <TextView
+                        android:id="@+id/tvSynopsis"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="Sinopsis belum tersedia."
+                        android:textSize="12sp"
+                        android:lineSpacingExtra="4dp"
+                        android:textColor="#646C80"
+                        android:fontFamily="@font/poppins_regular"/>
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- BORROWING POLICY -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:layout_marginBottom="10dp"
+                android:text="Ketentuan Hak Akses Peminjaman"
+                android:textColor="#17233D"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/poppins_bold"/>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="14dp"
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardElevation="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Format E-book Digital"
+                        android:textColor="#243E76"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/poppins_bold"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:text="Member dan Non-Member terdaftar dapat meminjam maksimal 3 E-book aktif selama 14 hari, dengan 1 kali perpanjangan selama 7 hari."
+                        android:textColor="#646C80"
+                        android:textSize="11sp"
+                        android:lineSpacingExtra="3dp"
+                        android:fontFamily="@font/poppins_regular"/>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginVertical="13dp"
+                        android:background="#E7EEFF"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Format Buku Fisik"
+                        android:textColor="#434A1A"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/poppins_bold"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:text="Member Aktif dapat meminjam maksimal 3 buku fisik selama 7 hari. Non-Member dapat mengajukan Baca di Tempat."
+                        android:textColor="#646C80"
+                        android:textSize="11sp"
+                        android:lineSpacingExtra="3dp"
+                        android:fontFamily="@font/poppins_regular"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp"
+                        android:padding="11dp"
+                        android:background="#FEE2E2"
+                        android:text="Pengguna dengan denda yang belum dibayar tidak dapat melakukan peminjaman baru."
+                        android:textColor="#991B1B"
+                        android:textSize="10sp"
+                        android:fontFamily="@font/poppins_regular"/>
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- REVIEWS -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:text="Ulasan Pembaca"
+                android:textColor="#17233D"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/poppins_bold"/>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                app:cardCornerRadius="14dp"
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardElevation="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:id="@+id/tvReviewSummary"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Belum ada ulasan pengguna."
+                        android:textColor="#646C80"
+                        android:textSize="12sp"
+                        android:fontFamily="@font/poppins_regular"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:padding="10dp"
+                        android:background="#E7EEFF"
+                        android:text="Hanya pengguna yang telah menyelesaikan transaksi peminjaman yang dapat memberikan ulasan."
+                        android:textColor="#243E76"
+                        android:textSize="10sp"
+                        android:fontFamily="@font/poppins_regular"/>
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ================= SIMULATION ================= -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="Simulasi Status Akun Peminjam"
+                android:textColor="#243E76"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:fontFamily="@font/poppins_bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Untuk preview pengujian. Nantinya menggunakan data Firebase."
+                android:textColor="#747781"
+                android:textSize="10sp"
+                android:fontFamily="@font/poppins_regular"/>
+
+            <!-- ROLE SWITCHER -->
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnRoleActive"
+                        android:layout_width="wrap_content"
+                        android:layout_height="38dp"
+                        android:text="Member Aktif"
+                        android:textSize="10sp"
+                        android:fontFamily="@font/poppins_bold"
+                        android:minWidth="0dp"
+                        android:paddingHorizontal="10dp"
+                        app:cornerRadius="9dp"/>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnRoleNonMember"
+                        android:layout_width="wrap_content"
+                        android:layout_height="38dp"
+                        android:layout_marginStart="5dp"
+                        android:text="Non-Member"
+                        android:textSize="10sp"
+                        android:fontFamily="@font/poppins_bold"
+                        android:minWidth="0dp"
+                        android:paddingHorizontal="10dp"
+                        app:cornerRadius="9dp"/>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnRoleExpired"
+                        android:layout_width="wrap_content"
+                        android:layout_height="38dp"
+                        android:layout_marginStart="5dp"
+                        android:text="Member Expired"
+                        android:textSize="10sp"
+                        android:fontFamily="@font/poppins_bold"
+                        android:minWidth="0dp"
+                        android:paddingHorizontal="10dp"
+                        app:cornerRadius="9dp"/>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnRoleGuest"
+                        android:layout_width="wrap_content"
+                        android:layout_height="38dp"
+                        android:layout_marginStart="5dp"
+                        android:text="Tamu / Guest"
+                        android:textSize="10sp"
+                        android:fontFamily="@font/poppins_bold"
+                        android:minWidth="0dp"
+                        android:paddingHorizontal="10dp"
+                        app:cornerRadius="9dp"/>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnRoleFines"
+                        android:layout_width="wrap_content"
+                        android:layout_height="38dp"
+                        android:layout_marginStart="5dp"
+                        android:text="Denda Belum Lunas"
+                        android:textSize="10sp"
+                        android:fontFamily="@font/poppins_bold"
+                        android:minWidth="0dp"
+                        android:paddingHorizontal="10dp"
+                        app:cornerRadius="9dp"/>
+
+                </LinearLayout>
+
+            </HorizontalScrollView>
+
+            <!-- ROLE STATUS -->
+
+            <TextView
+                android:id="@+id/tvRoleStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="9dp"
+                android:padding="12dp"
+                android:background="#EAF3B2"
+                android:text="Member Aktif"
+                android:textColor="#434A1A"
+                android:textSize="11sp"
+                android:fontFamily="@font/poppins_regular"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="16dp"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- ================= STICKY BORROW BUTTONS ================= -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingHorizontal="12dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"
+        android:background="#FFFFFF"
+        android:elevation="8dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBorrowEbook"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="5dp"
+            android:text="Pinjam E-book"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:textAllCaps="false"
+            android:fontFamily="@font/poppins_bold"
+            app:cornerRadius="10dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBorrowPhysical"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginStart="5dp"
+            android:text="Pinjam Buku"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:textAllCaps="false"
+            android:fontFamily="@font/poppins_bold"
+            app:cornerRadius="10dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

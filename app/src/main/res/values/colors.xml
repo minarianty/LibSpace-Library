@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <!-- Default Colors -->
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- LibSpace Brand Colors -->
+    <color name="libspace_primary">#FF3D568F</color>
+    <color name="libspace_secondary">#FF9FBAF1</color>
+    <color name="libspace_tertiary">#FFEAF3B2</color>
+    <color name="libspace_neutral">#FF1E293B</color>
+
+    <!-- Background Colors -->
+    <color name="libspace_background">#FFFDFDF5</color>
+    <color name="libspace_surface">#FFFFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="libspace_text_primary">#FF1E293B</color>
+    <color name="libspace_text_secondary">#FF64748B</color>
+    <color name="libspace_text_on_primary">#FFFFFFFF</color>
+
+    <!-- Border Colors -->
+    <color name="libspace_border">#FFE2E8F0</color>
+
+    <!-- Status Colors -->
+    <color name="libspace_available">#FFEAF3B2</color>
+    <color name="libspace_ebook">#FF9FBAF1</color>
+    <color name="libspace_borrowed">#FFFEF3C7</color>
+    <color name="libspace_borrowed_text">#FF92400E</color>
+
 </resources>

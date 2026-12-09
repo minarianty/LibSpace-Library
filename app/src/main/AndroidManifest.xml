@@ -11,16 +11,43 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.LibSpaceLibrary">
+
+        <activity android:name=".auth.LoginActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".auth.RegisterActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+
+        <activity android:name=".user.UserDashboardActivity" android:exported="false" />
+        <activity android:name=".membership.MembershipActivity" android:exported="false" />
+        <activity android:name=".membership.MembershipApplicationActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".membership.MembershipReviewActivity" android:exported="false" />
+        <activity android:name=".membership.MembershipSubmittedActivity" android:exported="false" />
+
+        <activity android:name=".borrowing.BorrowingActivity" android:exported="false" />
+        <activity android:name=".borrowing.BorrowDetailActivity" android:exported="false" />
+        <activity android:name=".borrowing.BorrowHistoryActivity" android:exported="false" />
+        <activity android:name=".notification.NotificationsActivity" android:exported="false" />
+        <activity android:name=".profile.ProfileActivity" android:exported="false" />
+        <activity android:name=".profile.FavoritesActivity" android:exported="false" />
+        <activity android:name=".fines.FinesActivity" android:exported="false" />
+        <activity android:name=".reader.EbookReaderActivity" android:exported="false" />
+
         <activity
-            android:name=".MainActivity"
+            android:name=".detail.BookDetailActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".catalog.CatalogActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".landing_page"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-    </application>
 
+    </application>
 </manifest>

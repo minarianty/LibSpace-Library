@@ -1,9 +1,46 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+
+    <!-- Base application theme -->
     <style name="Base.Theme.LibSpaceLibrary" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+
+        <!-- Global Typography: Poppins -->
+        <item name="android:fontFamily">@font/poppins</item>
+        <item name="fontFamily">@font/poppins</item>
+
+        <!-- Primary Colors -->
+        <item name="colorPrimary">@color/libspace_primary</item>
+        <item name="colorOnPrimary">@color/libspace_text_on_primary</item>
+        <item name="colorPrimaryContainer">@color/libspace_secondary</item>
+        <item name="colorOnPrimaryContainer">@color/libspace_text_primary</item>
+
+        <!-- Secondary Colors -->
+        <item name="colorSecondary">@color/libspace_secondary</item>
+        <item name="colorOnSecondary">@color/libspace_text_primary</item>
+        <item name="colorSecondaryContainer">@color/libspace_secondary</item>
+        <item name="colorOnSecondaryContainer">@color/libspace_text_primary</item>
+
+        <!-- Tertiary Colors -->
+        <item name="colorTertiary">@color/libspace_tertiary</item>
+        <item name="colorOnTertiary">@color/libspace_text_primary</item>
+        <item name="colorTertiaryContainer">@color/libspace_tertiary</item>
+        <item name="colorOnTertiaryContainer">@color/libspace_text_primary</item>
+
+        <!-- Background and Surface -->
+        <item name="android:colorBackground">@color/libspace_background</item>
+        <item name="colorSurface">@color/libspace_surface</item>
+        <item name="colorOnSurface">@color/libspace_text_primary</item>
+        <item name="colorSurfaceVariant">@color/libspace_background</item>
+        <item name="colorOnSurfaceVariant">@color/libspace_text_secondary</item>
+
+        <!-- Outline and Border -->
+        <item name="colorOutline">@color/libspace_border</item>
+
+        <!-- Text Colors -->
+        <item name="android:textColorPrimary">@color/libspace_text_primary</item>
+        <item name="android:textColorSecondary">@color/libspace_text_secondary</item>
+
     </style>
 
     <style name="Theme.LibSpaceLibrary" parent="Base.Theme.LibSpaceLibrary" />
+
 </resources>
